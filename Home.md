@@ -3,6 +3,7 @@ Welcome to the JBB Wiki! The following topics can help you getting started.
 ## Introduction
 
 - [[Introduction to JBB]] - What is JBB and how it can help you
+- [[Installing JBB]] - How to get JBB
 - [[JBB file format]] - How JBB files are structured
 - [JBB Benchmarks](http://wavesoft.github.io/make-your-javascript-resources-loade-30-percent-faster) - Testing JBB performance compared to other solutions
 
