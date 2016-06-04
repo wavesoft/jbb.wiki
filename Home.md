@@ -1,3 +1,32 @@
-Welcome to the JBB wiki!
+Welcome to the JBB Wiki! The following topics can help you getting started.
 
-Perhaps you are interested in the [[Cookbook]] for some snippets you can try?
+## Introduction
+
+- [[Introduction to JBB]] - What is JBB and how it can help you
+- [[JBB file format]] - How JBB files are structured
+- [JBB Benchmarks](http://wavesoft.github.io/make-your-javascript-resources-loade-30-percent-faster) - Testing JBB performance compared to other solutions
+
+## Creating Bundles
+
+- [[Creating a bundle]]
+- [[Compiling a bundle from command-line]]
+- [[Compiling a bundle with gulp-jbb]]
+- [[Compiling a bundle with the API]]
+
+## Loading Bundles
+
+- [[Loading from a stand-alone project]]
+- [[Loading from a Node.js project]]
+- [[Loading source bundles]]
+
+## Profiles
+
+- [[Profile guidelines]]
+- [[Creating a profile from scratch]]
+- [[Creating a profile with gulp-jbb-profile]]
+
+## Advanced topics
+
+- [[Monitoring the loading progress]]
+- [[Including javascript classes in a bundle]]
+
