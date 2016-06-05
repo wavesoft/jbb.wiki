@@ -7,7 +7,7 @@ If you have any questions you can join our gitter discussion by clicking the lin
 ## Tutorials
 
 - [[Encoding & Decoding a Simple Object]]
-- [[Encoding & Decoding User Objects]]
+- [[Encoding & Decoding User Objects with a Custom Profile]]
 - [[Creating a Simple Source Bundle]]
 - [[Loading the bundle from the Browser]]
 - [Using JBB with THREE.js](https://github.com/wavesoft/jbb/blob/master/doc/Tutorial%201%20-%20THREEjs/Using%20with%20THREEjs.md)
