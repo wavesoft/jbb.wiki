@@ -8,7 +8,7 @@ For both building JBB modules and run-time you will need `jbb` and the profiles 
 ~$ npm install --save jbb jbb-profile-three
 ```
 
-# Using CDN
+## Using CDN
 
 (Not available yet)
 
