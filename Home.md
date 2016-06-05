@@ -1,4 +1,11 @@
-Welcome to the JBB Wiki! The following topics can help you getting started.
+Welcome to the JBB Wiki! If this is your first time around here, I would recommend to start with the tutorials below. If you are more experienced you might find the other sections more interesting.
+
+If you have any questions you can join our Gitter channel: [![Join the chat at https://gitter.im/wavesoft/jbb](https://badges.gitter.im/wavesoft/jbb.svg)](https://gitter.im/wavesoft/jbb?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
+
+## Tutorials
+
+- [[Getting started with JBB]]
+- [Using jbb with THREE.js](https://github.com/wavesoft/jbb/blob/master/doc/Tutorial%201%20-%20THREEjs/Using%20with%20THREEjs.md)
 
 ## Introduction
 
