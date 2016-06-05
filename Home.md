@@ -11,6 +11,7 @@ Welcome to the JBB Wiki! The following topics can help you getting started.
 ## Creating Bundles
 
 - [[Creating a source bundle]] - Instructions how to create a `.jbbsrc` bundle
+- [[bundle.json Reference]] - All the parameters available for the bundle specs file
 - [[Compiling a bundle from command-line]] - How to create a `.jbb` from command-line
 - [[Compiling a bundle with gulp-jbb]] - How to integrate jbb compiler in your gulp set-up
 - [[Compiling a bundle with the API]] - How to create a `.jbb` binary bundle using the JBB API
@@ -20,7 +21,6 @@ Welcome to the JBB Wiki! The following topics can help you getting started.
 - [[Loading from a stand-alone project]] - How to load a bundle from a stand-alone project
 - [[Loading from a Node.js project]] - How to load a bundle from a node.js project
 - [[Loading source bundles]] - How to load `.jbbsrc` bundles
-- [[bundle.json Reference]] - All the options to the bundle specs file
 
 ## Profiles
 
