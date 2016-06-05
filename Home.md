@@ -20,7 +20,7 @@ Welcome to the JBB Wiki! The following topics can help you getting started.
 - [[Loading from a stand-alone project]] - How to load a bundle from a stand-alone project
 - [[Loading from a Node.js project]] - How to load a bundle from a node.js project
 - [[Loading source bundles]] - How to load `.jbbsrc` bundles
-- [[`bundle.json` Reference]] - All the options to the bundle specs file
+- [[bundle.json Reference]] - All the options to the bundle specs file
 
 ## Profiles
 
@@ -29,7 +29,7 @@ Welcome to the JBB Wiki! The following topics can help you getting started.
 - [[Creating a profile from scratch]] - How to create your own profile
 - [[Creating a profile with gulp-jbb-profile]] - How to simplify the bundle creation
 - [[List of known profiles]] - What profiles are currently available
-- [[`specs.yaml` Reference]] - All the options for the profile specs file
+- [[specs.yaml Reference]] - All the options for the profile specs file
 
 ## Advanced topics
 
