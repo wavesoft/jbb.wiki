@@ -81,7 +81,7 @@ decoder.load(function( err, db ) {
 });
 ```
 
-As JBB decoder reads the bundle it populates the object database. The second argument to the callback is the reference to this database. We can find our `borders` resource in the `simple` bundle under the `simple/borders` key:
+When the decoder finishes loading it will call your callback function passing the database of objects, as populated while reading the bundles. The second argument to the callback is the reference to this database. We can find our `borders` resource in the `simple` bundle under the `simple/borders` key:
 
 ```javascript
   // Just display the contents for now
