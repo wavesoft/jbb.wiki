@@ -19,6 +19,3 @@ A Javascript Binary Bundle (JBB) is an efficient, binary serialisation and bundl
 JBB helps you organise your resources in reusable packages, while in the same time can optimally compact them in binary bundles. These bundles are faster to load (about 30% faster) and easier to share and reuse.
 
 A great example can be found in the world of 3D graphics. Instead of using a different loader for all the different file formats, you can load everything once on a `node.js` instance and then write them down in a JBB bundle.
-
-## When to use JBB
-..
