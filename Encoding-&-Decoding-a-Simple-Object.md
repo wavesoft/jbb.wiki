@@ -65,7 +65,7 @@ For this purpose, the first argument to the decoder constructor is the path were
 var decoder = new Decoder("./");
 ```
 
-You should then call the `add` function to add one or more bundles to load:
+You should then call the `add` function to specify one or more bundles to load:
 
 ```javascript
 // Add bundle to load
