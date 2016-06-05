@@ -11,7 +11,7 @@ Welcome to the JBB Wiki! The following topics can help you getting started.
 ## Creating Bundles
 
 - [[Creating a source bundle]] - Instructions how to create a `.jbbsrc` bundle
-- [[Compiling a bundle from command-line]] - How to create a `.jbb` binary file from your `.jbbsrc`
+- [[Compiling a bundle from command-line]] - How to create a `.jbb` from command-line
 - [[Compiling a bundle with gulp-jbb]] - How to integrate jbb compiler in your gulp set-up
 - [[Compiling a bundle with the API]] - How to create a `.jbb` binary bundle using the JBB API
 
