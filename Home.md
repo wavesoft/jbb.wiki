@@ -26,6 +26,7 @@ Welcome to the JBB Wiki! The following topics can help you getting started.
 - [[Profile guidelines]]
 - [[Creating a profile from scratch]]
 - [[Creating a profile with gulp-jbb-profile]]
+- [[List of known profiles]]
 
 ## Advanced topics
 
