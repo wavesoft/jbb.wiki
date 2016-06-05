@@ -8,7 +8,7 @@ You will need [Node.js](https://nodejs.org/en/) 3.0 installed. Then you will nee
 npm install jbb
 ```
 
-We also need some data for our bundle. A good candidate is [the borders of the countries of the world](https://github.com/johan/world.geo.json/blob/master/countries.geo.json). To get them you can type:
+We also need some data for our bundle. A good candidate is [the borders of the countries of the world](https://github.com/johan/world.geo.json/blob/master/countries.geo.json). To get them you can use:
 
 ```
 wget https://raw.githubusercontent.com/johan/world.geo.json/master/countries.geo.json
