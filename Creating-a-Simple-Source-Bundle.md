@@ -240,3 +240,38 @@ For `mike.json`:
 ```
 
 And now we are ready to compile our bundle.
+
+### 3. Compiling the bundle
+
+To compile the bundle we are going to use the `gulp-jbb` plug-in for gulp. This way it's very easy to integrate this process to your existing build process.
+
+Let's start by creating the following `gulpfile.js`:
+
+```javascript
+var gulp 		= require('gulp');
+var jbb 		= require('gulp-jbb');
+
+// Compile specs.yaml to profile-*.js
+gulp.task('default', function() {
+  return gulp
+    .src([ "users.jbbsrc" ])
+    .pipe(jbb({
+      profile: "."
+    }))
+    .pipe(gulp.dest('.'));
+});
+```
+
+The `profile` option in the `jbb()` pipe instructs JBB to use the profile from our working directory. The profile is the directory were the `profile-encode`, `profile-decode` and `profile-load` scripts are located.
+
+We can now compile our source bundle using `gulp`:
+
+```
+~$ gulp
+[10:51:40] Using gulpfile ~/gulpfile.js
+[10:51:40] Starting 'default'...
+[10:51:40] Finished 'default' after 53 ms
+~$ ls
+-rwxr-xr-x    1 user  staff   136B Jun  6 10:45 users.jbb
+```
+
