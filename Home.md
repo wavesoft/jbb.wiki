@@ -18,6 +18,7 @@ If you have any questions you can join our gitter discussion by clicking the lin
 - [[Installing JBB]] - How to get JBB
 - [[JBB file format]] - How JBB files are structured
 - [[JBB Op-Codes]] - How JBB encodes it's primitives
+- [[JBB Performance]] - How JBB compares to BSON and MsgPack
 - [JBB Benchmarks](http://wavesoft.github.io/make-your-javascript-resources-loade-30-percent-faster) - Testing JBB performance compared to other solutions
 
 ## Creating Bundles
