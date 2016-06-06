@@ -24,7 +24,7 @@ Objects.User = function( name, age, color ) {
    this.color = color;
 }
 Objects.User.prototype.sayHello = function() {
-   console.log("Hello, I am "+this.name+", "+this.profession+" and my favourite color is "+this.color.toHex());
+   console.log("Hello, I am "+this.name+", "+this.age+" years old and my favourite color is "+this.color.toHex());
 }
 
 // A simple Color object
@@ -189,7 +189,108 @@ Now, you can verify that the objects in the bundle are indeed of our custom type
 
 ## Final Result
 
+Contents of `specs.yaml`:
+
+```yaml
+@uuid: 2049
+@revision: 1
+
+# Load `Objects` from objects.js
+@require:
+    Objects: ./objects
+
+# The user object
+Objects.User:
+  properties:
+    - name
+    - age
+    - color
+
+# The color object
+Objects.Color:
+  properties:
+    - red
+    - green
+    - blue
+    - color
+```
+
+Contents of `objects.js`:
+
+```javascript
+var Objects = {};
+
+// A simple User object
+Objects.User = function( name, age, color ) {
+   this.name = name;
+   this.age = age;
+   this.color = color;
+}
+Objects.User.prototype.sayHello = function() {
+   console.log("Hello, I am "+this.name+", "+this.age+" years old and my favourite color is "+this.color.toHex());
+}
+
+// A simple Color object
+Objects.Color = function( red, green, blue ) {
+   this.red = red;
+   this.green = green;
+   this.blue = blue;
+   this.color = (blue << 16) | (green << 8) | red;
+}
+Objects.Color.prototype.toHex = function() {
+   return "#" + this.red.toString(16) + this.green.toString(16) + this.blue.toString(16);
+}
+
+// Expose the `Objects variable
+module.exports = Objects;
+```
+
 Contents of `encode.js`:
 
 ```javascript
+var Encoder = require('jbb/encoder');
+var Objects = require('./objects');
+var ObjectsProfile = require('./profile-encode');
+
+// Open a new bundle
+var bundle = new Encoder("custom.jbb");
+
+// Add a profile for our custom objects
+bundle.addProfile( ObjectsProfile );
+
+// Add some people
+bundle.encode(new Objects.User(
+   "Bob Doe", 46, new Objects.Color(0xAA, 0xBB, 0xCC)
+), "users/bob");
+bundle.encode(new Objects.User(
+   "Mike Johanson", 36, new Objects.Color(0x13, 0xFF, 0x45)
+), "users/mike");
+
+// Don't forget to close the bundle
+bundle.close();
+```
+
+Contents of `decode.js`:
+
+```javascript
+var Decoder = require('jbb/decoder');
+var ObjectsProfile = require('./profile-decode');
+
+// Open a decoder and point it to the base directory
+// were the bundle is loaded
+var decoder = new Decoder("./");
+
+// Add our decoding profile
+decoder.addProfile( ObjectsProfile );
+
+// Add bundle to load
+decoder.add("custom.jbb");
+
+// Load it
+decoder.load(function( err, db ) {
+
+   db['custom/users/bob'].sayHello();
+   db['custom/users/mike'].sayHello();
+
+});
 ```
