@@ -1,4 +1,4 @@
-On this tutorial we are going to create a JBB profile for encoding custom objects. The we will use the JBB API to encode some these objects into a bundle and then read them back.
+In this tutorial we are going to create a JBB profile for encoding custom objects. The we will use the JBB API to encode some these objects into a bundle and then read them back.
 
 ## Preparation
 
