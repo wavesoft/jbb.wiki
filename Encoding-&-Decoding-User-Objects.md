@@ -195,7 +195,9 @@ Now, you can verify that the objects in the bundle are indeed of our custom type
    db['custom/users/mike'].sayHello();
 ```
 
-And you can now test your scripts:
+### 6. Trying the example
+
+Now we can test your scripts:
 
 ```
 ~$ node encode.js
