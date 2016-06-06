@@ -170,3 +170,73 @@ Finally, we must return `true` in the code branches that we have handled the use
 ```
 
 ### 2. Creating a source bundle
+
+The source bundle is a directory that contains all of our resources and an index file called `bundle.json`. Let's start by creating our 'users' bundle:
+
+```
+~$ mkdir users.jbbsrc
+```
+
+Also create a new file called `bundle.json` inside the folder with the following contents:
+
+```json
+{
+  "name": "users",
+  "exports": {
+
+  }
+}
+```
+
+The bare minimum requirements for a source bundle is the `name` of the bundle and an `exports` section were we are going to define the resources this bundle exports. You can refer to the [[bundle.json Reference]] if you want more information regarding the syntax of this file.
+
+The `exports` section has the following general:
+
+```json
+  "exports": {
+
+    "<Loader Class>": {
+      "<Resrouce Name>": <Loader Specs>,
+      ...
+    }
+
+  }
+```
+
+According to the `profile-loader` we created in the previous step we have two loader classes: `Objects.User` and `Objects.Color` that use the path to the file as loader specifications. This means that in order to load two users from the file we will specify: 
+
+```json
+{
+  "name": "users",
+  "exports": {
+    "Objects.User": {
+      "mike": "mike.json",
+      "bob": "bob.json"
+    }
+  }
+}
+```
+
+The files `mike.json` and `bob.json` must be located in the bundle directory and their path is relevant to the folder. So let's create them:
+
+For `bob.json`:
+
+```json
+{
+   "name": "Bob Doe",
+   "age": 46,
+   "color": [ 170, 187, 204 ]
+}
+```
+
+For `mike.json`:
+
+```json
+{
+   "name": "Mike Johanson",
+   "age": 36,
+   "color": [ 19, 255, 69 ]
+}
+```
+
+And now we are ready to compile our bundle.
