@@ -1,4 +1,4 @@
-On this tutorial we are going to use the JBB API to encode some simple javascript primitives into a bundle and then read them back.
+In this tutorial we are going to use the JBB API to encode some simple javascript primitives into a bundle and then read them back.
 
 ## Preparation
 
