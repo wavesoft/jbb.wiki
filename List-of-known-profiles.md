@@ -2,12 +2,14 @@ The following table contains a list of the publicly available JBB profiles that 
 
 <table>
   <tr>
+    <th>UUID</th>
     <th>Name</th>
     <th>Purpose</th>
     <th>Download</th>
   </tr>
   <tr>
-    <th>jbb-profile-three</th>
+    <th>0x001</th>
+    <td>jbb-profile-three</td>
     <td>The specifications for encoding most of the <a href="https://github.com/mrdoob/three.js">three.js<a/> objects, including loaders.</td>
     <td><a href="https://github.com/wavesoft/jbb-profile-three/releases" target="_blank">Download</a></td>
   </tr>
