@@ -10,6 +10,8 @@ npm install jbb gulp gulp-jbb-profile
 
 ## Step-by-Step Process
 
+### 1. Defining our objects
+
 First of all, we are going to define the objects we are going to use. We are going to put them in a separate file called `objects.js` in order to refer to them when needed.
 
 For our test, we are going to create two objects. a `Color` object that contains the 3 components of a color (red, green, blue) and a `User` that contains some simple properties:
@@ -43,6 +45,8 @@ module.exports = Objects
 ```
 
 Now that we know our objects, we are going to create a specifications file for our profile, that will be processed by [gulp-jbb-profile](https://github.com/wavesoft/gulp-jbb-profile) to compile our profile files.
+
+### 2. Creating profile specifications
 
 Create a new file called `specs.yaml`. This is just a plain YAML file that defines which properties of which object are of interest for JBB.
 
@@ -78,6 +82,8 @@ Objects.Color:
     - color
 ```
 
+### 3. Using gulp to compile the specs
+
 Now that we have our specifications file we can compile it into a profile. To do so, we are going to use `gulp` and the `gulp-jbb-profile` plug-in. The following `gulpfile.js` performs this task:
 
 ```javascript
@@ -110,6 +116,8 @@ Now if you just run `gulp` the profile compiler should create two new files:
 ```
 
 The two new scripts `profile-encode.js` and `profile-decode.js` were generated based on your specifications. If you want you can have a look to understand how profiles work. You can also refer to the [[Introduction to Profiles]] for more information.
+
+### 4. Encoding Bundle
 
 Now that we have our profile we can try encoding some data. Let's create a new file called `encode.js`, and let's start by getting a reference to the JBB encoder, to our objects and to our new encoding profile.
 
@@ -147,6 +155,8 @@ And finally we must close the bundle.
 // Don't forget to close the bundle
 bundle.close();
 ```
+
+### 5. Decoding Bundle
 
 Likewise, on the `decode.js` we are going to start getting a reference to the JBB decoder and to our decoding profile:
 
