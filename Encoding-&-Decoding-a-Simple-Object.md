@@ -16,6 +16,8 @@ wget https://raw.githubusercontent.com/johan/world.geo.json/master/countries.geo
 
 ## Step-by-Step Process
 
+### 1. Encoding Data
+
 We are going to create two files, one for encoding our data and one for decoding. Let's call the first `encode.js` and the second `decode.js`.
 
 On our `encode.js` we are going to start by getting a reference to the JBB encoder. Each instance of this class manages a single bundle. You can call the `encode` function to put resources in the bundle and the `close` function to finalise the bundle.
@@ -48,6 +50,8 @@ Don't forget to call the `close` function in order to finalize the bundle.
 // Don't forget to close the bundle
 bundle.close();
 ```
+
+### 2. Decoding Data
 
 Likewise, on the `decode.js` we are going to start getting a reference to the JBB decoder:
 
@@ -87,6 +91,8 @@ When the decoder finishes loading it will call your callback function passing th
   // Just display the contents for now
   console.log(db['simple/borders']);
 ```
+
+### 3. Trying the example
 
 We can now test our sample:
 
