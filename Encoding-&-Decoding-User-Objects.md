@@ -185,7 +185,17 @@ Now, you can verify that the objects in the bundle are indeed of our custom type
    db['custom/users/mike'].sayHello();
 ```
 
+And you can now test your scripts:
 
+```
+~$ node encode.js
+~$ ls
+...
+-rw-r--r--    1 user  staff   152B Jun  6 02:09 custom.jbb
+~$ node decode.js
+Hello, I am Bob Doe, 46 years old and my favourite color is #aabbcc
+Hello, I am Mike Johanson, 36 years old and my favourite color is #13ff45
+```
 
 ## Final Result
 
