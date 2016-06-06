@@ -192,7 +192,7 @@ The bare minimum requirements for a source bundle is the `name` of the bundle an
 
 The `exports` section has the following general:
 
-```json
+```
   "exports": {
 
     "<Loader Class>": {
