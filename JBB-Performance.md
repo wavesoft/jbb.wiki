@@ -223,7 +223,9 @@ We also tested how well the file gets compressed, since GZip compression can be 
   </tr>
 </table>
 
-## Test Scripts
+## Reference Scripts
+
+The following code snippets were used to measure the numbers above:
 
 ### Loaders & Generators
 
