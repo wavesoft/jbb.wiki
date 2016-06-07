@@ -12,6 +12,9 @@ You need to download and include in your page the following files:
 // Instantiate binary loader
 var loader = new JBB.BinaryLoader("/path/to/bundles");
 
+// Add one or more profiles that used to create your bundles
+loader.addProfile( JBB.Profiles["three"] );
+
 // Add one or more bundles to load
 loader.add("bundle_name.jbb");
 loader.add("sparse_bundle_name.jbbp");
