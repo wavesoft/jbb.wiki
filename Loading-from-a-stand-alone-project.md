@@ -15,7 +15,7 @@ Each one of these files will create/extend the global `JBB` namespace. The profi
 var loader = new JBB.BinaryLoader("/path/to/bundles");
 
 // Add one or more profiles that used to create your bundles
-loader.addProfile( JBB.Profiles["three"] );
+loader.addProfile( JBB.Profile["three"] );
 
 // Add one or more bundles to load
 loader.add("bundle_name.jbb");
