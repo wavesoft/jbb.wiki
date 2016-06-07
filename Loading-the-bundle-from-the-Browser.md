@@ -114,6 +114,8 @@ And then open http://127.0.0.1:8080/index.html
 
 You will see something like this:
 
+[[img/tutor-3-result.png]]
+
 ## Final Result
 
 Contents of `index.html`:
