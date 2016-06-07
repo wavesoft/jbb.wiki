@@ -16,6 +16,7 @@ If you have any questions you can join our gitter discussion by clicking the lin
 
 - [[Introduction to JBB]] - What is JBB and how it can help you
 - [[Installing JBB]] - How to get JBB
+- [[Frequently Asked Questions]] - For your questions
 - [[JBB file format]] - How JBB files are structured
 - [[JBB Op-Codes]] - How JBB encodes it's primitives
 - [[JBB Performance]] - How JBB compares to BSON and MsgPack
