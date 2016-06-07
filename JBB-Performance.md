@@ -1,0 +1,142 @@
+For this performance tests we compared the following encoders:
+
+* Native JSON
+* [jbb](https://www.npmjs.com/package/jbb) v1.3.7
+* [msgpack](https://www.npmjs.com/package/msgpack) v1.0.2
+* [bson](https://www.npmjs.com/package/bson) v0.4.23
+
+For the following data:
+
+1. [Low-resolution Country Polygons (GeoJSON)](https://github.com/johan/world.geo.json/blob/master/countries.geo.json) (251K)
+2. [High-resolution Country Polygons (GeoJSON)](http://data.okfn.org/data/datasets/geo-boundaries-world-110m) (673K)
+3. [Randomly generated JSON, mostly with strings](http://www.json-generator.com/) (961K)
+4. 50,000 times repeated instance of `{ 'abcdef' : 1, 'qqq' : 13, '19' : [1, 2, 3, 4] }` (1.8M)
+5. 50,000 times repeated instance of `{ 'abcdef' : Math.random(), 'qqq' : 13, '19' : [Math.random(), Math.random(), Math.random(), Math.random()] } (5.9M)
+
+## Results
+
+We compared the output file size and and loading time. The results are the following:
+
+<table>
+  <tr>
+    <th rowspan="2">Case</th>
+    <th colspan="3">JSON</th>
+    <th colspan="3">BSON</th>
+    <th colspan="3">MsgPack</th>
+    <th colspan="3">JBB</th>
+  </tr>
+  <tr>
+    <th>Size</th>
+    <th>Encode</th>
+    <th>Decode</th>
+    <th>Size</th>
+    <th>Encode</th>
+    <th>Decode</th>
+    <th>Size</th>
+    <th>Encode</th>
+    <th>Decode</th>
+    <th>Size</th>
+    <th>Encode</th>
+    <th>Decode</th>
+  </tr>
+  <tr>
+    <th>1</th>
+
+    <td>251K</td>
+    <td>5.784ms</td>
+    <td>4.428ms</td>
+
+    <td>349K</td>
+    <td>33.713ms</td>
+    <td>32.986ms</td>
+
+    <td>214K</td>
+    <td>6.021ms</td>
+    <td>8.770ms</td>
+
+    <td>110K</td>
+    <td>127.750ms</td>
+    <td>7.962ms</td>
+
+  </tr>
+  <tr>
+    <th>2</th>
+
+    <td>588K</td>
+    <td>8.444ms</td>
+    <td>13.871ms</td>
+
+    <td>534K</td>
+    <td>41.690ms</td>
+    <td>48.039ms</td>
+
+    <td>361K</td>
+    <td>14.350ms</td>
+    <td>18.508ms</td>
+
+    <td>157K</td>
+    <td>215.315ms</td>
+    <td>18.269ms</td>
+
+  </tr>
+  <tr>
+    <th>3</th>
+
+    <td>752K</td>
+    <td>5.110ms</td>
+    <td>13.339ms</td>
+
+    <td>801K</td>
+    <td>33.584ms</td>
+    <td>30.697ms</td>
+
+    <td>667K</td>
+    <td>18.537ms</td>
+    <td>16.346ms</td>
+
+    <td>523K</td>
+    <td>186.009ms</td>
+    <td>18.545ms</td>
+
+  </tr>
+  <tr>
+    <th>4</th>
+
+    <td>1,806K</td>
+    <td>59.316ms</td>
+    <td>84.020ms</td>
+
+    <td>3,407K</td>
+    <td>237.391ms</td>
+    <td>404.492ms</td>
+
+    <td>977K</td>
+    <td>151.971ms</td>
+    <td>153.366ms</td>
+
+    <td>104B</td>
+    <td>294.919ms</td>
+    <td>5.308ms</td>
+
+  </tr>
+  <tr>
+    <th>5</th>
+
+    <td>6,023K</td>
+    <td>117.916ms</td>
+    <td>111.693ms</td>
+
+    <td>4,384K</td>
+    <td>304.340ms</td>
+    <td>368.778ms</td>
+
+    <td>2,930K</td>
+    <td>168.251ms</td>
+    <td>186.816ms</td>
+
+    <td>1,074K</td>
+    <td>539.299ms</td>
+    <td>79.913ms</td>
+
+  </tr>
+</table>
