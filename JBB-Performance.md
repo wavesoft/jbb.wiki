@@ -121,6 +121,8 @@ We compared the output file size and and loading time. The results are the follo
 
 ### B. Encoded File Size
 
+We also tested how well the file gets compressed, since GZip compression can be transparently applied on HTTP data.
+
 <table>
   <tr>
     <th rowspan="2">Data</th>
