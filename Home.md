@@ -26,7 +26,6 @@ If you have any questions you can join our gitter discussion by clicking the lin
 - [[Creating a source bundle]] - Instructions how to create a `.jbbsrc` bundle
 - [[bundle.json Loader Classes]] - All known `bundle.json` loader classes
 - [[bundle.json Reference]] - All the parameters available for the bundle specs file
-
 - [[Compiling a bundle from command-line]] - How to create a `.jbb` from command-line
 - [[Compiling a bundle with gulp-jbb]] - How to integrate jbb compiler in your gulp set-up
 - [[Compiling a bundle with the API]] - How to create a `.jbb` binary bundle using the JBB API
