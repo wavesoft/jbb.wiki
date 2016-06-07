@@ -14,9 +14,9 @@ If you have any questions you can join our gitter discussion by clicking the lin
 
 ## Examples
 
-- [THREE.js Example 1](http://rawgit.com/wavesoft/jbb-tests/800848f7413c93c5aca16f6ac0c2d3746a335468/jbb_test_loader_1.html) - [ [source](https://github.com/wavesoft/jbb-tests/blob/master/jbb_test_loader_1.html) ]
-- [THREE.js Example 2](http://rawgit.com/wavesoft/jbb-tests/800848f7413c93c5aca16f6ac0c2d3746a335468/jbb_test_loader_2.html) - [ [source](https://github.com/wavesoft/jbb-tests/blob/master/jbb_test_loader_2.html) ]
-- [Loading source and binary bundles](http://rawgit.com/wavesoft/jbb-tests/800848f7413c93c5aca16f6ac0c2d3746a335468/jbb_test_timing.html) - [ [source](https://github.com/wavesoft/jbb-tests/blob/master/jbb_test_timing.html) ]
+- [THREE.js Example 1](http://rawgit.com/wavesoft/jbb-tests/5fce2f407c18250c436a531d12fd65492552229a/jbb_test_loader_1.html) - [ [source](https://github.com/wavesoft/jbb-tests/blob/master/jbb_test_loader_1.html) ]
+- [THREE.js Example 2](http://rawgit.com/wavesoft/jbb-tests/5fce2f407c18250c436a531d12fd65492552229a/jbb_test_loader_2.html) - [ [source](https://github.com/wavesoft/jbb-tests/blob/master/jbb_test_loader_2.html) ]
+- [Loading source and binary bundles](http://rawgit.com/wavesoft/jbb-tests/5fce2f407c18250c436a531d12fd65492552229a/jbb_test_timing.html) - [ [source](https://github.com/wavesoft/jbb-tests/blob/master/jbb_test_timing.html) ]
 
 ## Introduction
 
