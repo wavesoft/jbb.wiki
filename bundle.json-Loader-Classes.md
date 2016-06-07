@@ -47,17 +47,17 @@ The following loader classes are exposed by the `jbb-profile-three`.
   <tr>
     <th><code>THREE.UTF8Loader</code></th>
     <td>Loads UTF8 encoded meshes.</td>
-    <td><code>"path/to/file"</code></td>
+    <td><code>"path/to/file.utf8"</code></td>
   </tr>
   <tr>
     <th><code>THREE.VRMLLoader</code></th>
     <td>Loads <code>.vrml</code> models.</td>
-    <td><code>"path/to/file"</code></td>
+    <td><code>"path/to/file.vrml"</code></td>
   </tr>
   <tr>
     <th><code>THREE.VTKLoader</code></th>
     <td>Loads binary and ASCII <code>.vtk</code> and <code>.vtp</code> models.</td>
-    <td><code>"path/to/file"</code></td>
+    <td><code>"path/to/file.vtk"</code></td>
   </tr>
   <tr>
     <th><code>THREE.BinaryLoader</code></th>
@@ -103,23 +103,23 @@ The following loader classes are exposed by the `jbb-profile-three`.
   <tr>
     <th><code>THREE.RGBELoader</code></th>
     <td>Loads <code>.hdr</code> HDR textures.</td>
-    <td><code>"path/to/file"</code></td>
+    <td><code>"path/to/file.hdr"</code></td>
   </tr>
   <tr>
     <th><code>THREE.TGALoader</code></th>
     <td>Loads TARGA <code>.tga</code> textures.</td>
-    <td><code>"path/to/file"</code></td>
+    <td><code>"path/to/file.tga"</code></td>
   </tr>
 
   <tr>
     <th><code>THREE.STLLoader</code></th>
     <td>Loads stereolithography <code>.stl</code> files.</td>
-    <td><code>"path/to/file"</code></td>
+    <td><code>"path/to/file.stl"</code></td>
   </tr>
   <tr>
     <th><code>THREE.SVGLoader</code></th>
     <td>Loads 2D <code>.svg</code> shapes.</td>
-    <td><code>"path/to/file"</code></td>
+    <td><code>"path/to/file.svg"</code></td>
   </tr>
 
   <tr>
