@@ -24,7 +24,10 @@ A great example can be found in the world of 3D graphics. Instead of using a dif
 
 JBB is quite slow on encoding, but very fast on decoding and quite efficient on it's size [compared to other binary protocols](https://github.com/wavesoft/jbb/wiki/JBB-Performance). This makes it an ideal archiving format, but a quite bad streaming encoder. So prefer JBB:
 
-* If you are loading many resources over AJAX requests
-* If you have too many loading formats and you don't want all of them in your run-time
-* If you want to create re-usable bundles of resources (ex. model or texture packages, datasets)
-* If your data contains lots of numbers (ex. 3d meshes, time-series)
+* __If you are loading many resources over AJAX requests__ <br />JBB can pack them in a single bundle and load all of them in a single request.
+
+* __If you have too many loading formats and you don't want all of them in your run-time__ <br />You can use all your existing loaders at compile-time and then use only JBB at run-time.
+
+* __If you want to create re-usable bundles of resources__ (ex. model or texture packages, datasets) <br />You can pack not only Javascript bundles, but images and other static files too. Therefore a single bundle can contain all the information you need for an entire 3D scene.
+
+* __If your data contains lots of numbers or repeating data__ (ex. 3d meshes, time-series) <br />JBB is specially optimised for numerical arrays, while it's data de-duplication mechanism can reduce the size even further. 
