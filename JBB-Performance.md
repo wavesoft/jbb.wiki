@@ -1,4 +1,4 @@
-For this performance tests we compared the following encoders:
+For this performance tests we compared the following various binary encoders available on `npm` for javascript applications:
 
 * Native JSON
 * [jbb](https://www.npmjs.com/package/jbb) v1.3.7
