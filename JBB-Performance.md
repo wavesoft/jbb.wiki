@@ -1,3 +1,9 @@
+In the javascript world there quite few binary encoding projects. The most widespread ones are the Binary-JSON (BSON) and MessagePack file formats. Even though they are not directly targeting Javascript applications, they are available as `npm` modules for both node.js and the browser.
+
+For this performance tests we tested these technologies for a variety of data sets.
+
+## Set-Up
+
 For this performance tests we compared the following various binary encoders available on `npm` for javascript applications:
 
 * Native JSON
