@@ -12,7 +12,7 @@ In addition you need the profiles you are using:
 npm install jbb-profile-three
 ```
 
-## Guidelines
+## Example gulpfile.js
 
 ```javascript
 var gulp  = require('gulp');
