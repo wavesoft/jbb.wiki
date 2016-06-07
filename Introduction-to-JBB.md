@@ -1,3 +1,5 @@
+[[img/jbb-desc.png]]
+
 A Javascript Binary Bundle (JBB) is an efficient, binary serialisation and bundling format for Javascript structures and resources. It is similar to [BJSON](http://bjson.org/) or [MessagePack](http://msgpack.org/index.html), but it can do much more:
 
 1. __It's designed for javascript__ <br/>Instead of creating yet another binary serialisation format, JBB is designed to be as close to native javascript structures as possible. It optimally uses `TypedArrays`, with an appropriate file format for this purpose, making it the most efficient solution for the browser.
