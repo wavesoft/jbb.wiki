@@ -11,7 +11,7 @@ For the following data:
 2. [High-resolution Country Polygons (GeoJSON)](http://data.okfn.org/data/datasets/geo-boundaries-world-110m) (673K)
 3. [Randomly generated JSON, mostly with strings](http://www.json-generator.com/) (961K)
 4. 50,000 times repeated instance of `{ 'abcdef' : 1, 'qqq' : 13, '19' : [1, 2, 3, 4] }` (1.8M)
-5. 50,000 times repeated instance of `{ 'abcdef' : Math.random(), 'qqq' : 13, '19' : [Math.random(), Math.random(), Math.random(), Math.random()] } (5.9M)
+5. 50,000 times repeated instance of `{ 'abcdef' : Math.random(), 'qqq' : 13, '19' : [Math.random(), Math.random(), Math.random(), Math.random()] }` (5.9M)
 
 ## Results
 
