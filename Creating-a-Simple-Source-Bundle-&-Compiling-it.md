@@ -251,7 +251,7 @@ Let's start by creating the following `gulpfile.js`:
 var gulp 		= require('gulp');
 var jbb 		= require('gulp-jbb');
 
-// Compile specs.yaml to profile-*.js
+// Compile source bundle
 gulp.task('default', function() {
   return gulp
     .src([ "users.jbbsrc" ])
