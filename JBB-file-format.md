@@ -1,3 +1,7 @@
+:warning: __This format is Architecture-Dependant: This means if you are compiling a binary bundle in little-endian machine it will *only* work on little-endian machines!__
+
+***
+
 The JBB bundles are organised in 4 different streams, depending on the bit-length of the encoded structures:
 
 * __`8-bit` Stream__ [S8]: For Op-Codes, UINT8, INT8
