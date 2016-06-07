@@ -6,7 +6,7 @@ None. Just the files you want to encode.
 
 A source bundle is just a folder that contains your files and the entry point file `bundle.json`. 
 
-<img src="img/bundle-folder.png" width="640" />
+<img src="img/bundle-folder.png" width="320" />
 
 This file defines which resources should be embedded in the bundle, which loader to use in order to read them and under which name they are exposed.
 
