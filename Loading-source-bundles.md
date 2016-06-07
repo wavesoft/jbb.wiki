@@ -8,7 +8,7 @@ npm install --save jbb
 
 ## Code Example
 
-Even though it's not recommended, since it's way more complicated, you can load a `.jbbsrc` bundle in the browser or in your `node.js` project.
+Even though it's not recommended, since it's more heavyweight, you can load a `.jbbsrc` bundle in the browser or in your `node.js` project.
 
 ```javascript
 // Get a reference to the JBB loader
