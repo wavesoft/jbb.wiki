@@ -1,6 +1,8 @@
 In the javascript world there quite few binary encoding projects. The most widespread ones are the Binary-JSON (BSON) and MessagePack file formats. Even though they are not directly targeting Javascript applications, they are available as `npm` modules for both node.js and the browser.
 
-For this performance tests we tested these technologies for a variety of data sets.
+For this performance tests we tested these technologies for a variety of data sets. It was surprising to see that JBB outperformed the other two both in file size and loading speed.
+
+The encoding time of JBB is slower because of the way the bundles are created: Each one of [it's four data streams](https://github.com/wavesoft/jbb/wiki/JBB-file-format) are written into 4 individual files and then merged into the final bundle. In addition, JBB is not a streaming format, requiring some additional time to compile it's internal lookup tables.
 
 ## Set-Up
 
