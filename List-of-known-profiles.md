@@ -8,7 +8,7 @@ The following table contains a list of the publicly available JBB profiles that 
     <th>Download</th>
   </tr>
   <tr>
-    <th>0x001</th>
+    <th>0x001 <br/><img src="https://img.shields.io/npm/v/jbb-profile-three.svg?label=version&maxAge=2592000" /></th>
     <td>jbb-profile-three</td>
     <td>The specifications for encoding most of the <a href="https://github.com/mrdoob/three.js">three.js<a/> objects, including loaders.</td>
     <td><a href="https://github.com/wavesoft/jbb-profile-three/releases" target="_blank">Download</a></td>
