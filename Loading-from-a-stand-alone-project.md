@@ -5,7 +5,9 @@ You need to download and include in your page the following files:
 * JBB Run-time (https://github.com/wavesoft/jbb/releases)
 * JBB Profile (https://github.com/wavesoft/jbb/wiki/List-of-known-profiles) for every object class you are using
 
-## Example
+Each one of these files will create/extend the global `JBB` namespace. Each profile will be available in the `JBB.Profile` namespace.
+
+## Code Example
 
 ```javascript
 
