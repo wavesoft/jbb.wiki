@@ -1,3 +1,15 @@
+## Requirements
+
+The `jbb` npm module contains the `jbbc` utility that you can use to compile your source bundles:
+
+```
+npm install -g jbb
+```
+
+## Guidelines
+
+:warning: _This is an older documentation. The specifications have changed._
+
 A `jbb` bundle contains serialized javascript data structures. This means that they must first be loaded in memory before dumped in the file. The `jbb` compiler can help you on this task. 
 
 In order for the compiler to know how to handle your resources, you will need to specify a particular `jbb` profile. Each *profile* contains a Table of Known Objects, along with parsing and encoding instructions for the compiler.
