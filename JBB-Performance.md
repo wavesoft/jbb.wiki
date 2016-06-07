@@ -220,3 +220,107 @@ We compared the output file size and and loading time. The results are the follo
 
   </tr>
 </table>
+
+## Test Scripts
+
+### Loaders & Generators
+
+For loading the sample JSON files:
+
+```js
+var fs = require('fs');
+var _data = JSON.parse(fs.readFileSync('data.json', 'utf8'));
+```
+
+For generating dataset 4:
+
+```js
+var _data = [];
+for (var i=0; i<50000; i++) {
+  _data.push(
+    { 'abcdef' : 1, 'qqq' : 13, '19' : [1, 2, 3, 4] }
+  );
+}
+```
+
+For generating dataset 5:
+
+```js
+var _data = [];
+for (var i=0; i<50000; i++) {
+  _data.push(
+    { 'abcdef' : Math.random(), 'qqq' : 13, '19' : [Math.random(),Math.random(),Math.random(),Math.random()] }
+  );
+}
+```
+
+### Encoder & Decoder
+
+For JSON:
+
+```js
+// Write down JSON
+console.time('Write JSON');
+fs.writeFileSync('test-data.json', JSON.stringify(_data))
+console.timeEnd('Write JSON');
+
+// Read json
+console.time('Read JSON');
+_saved = JSON.parse(fs.readFileSync('test-data.json'));
+console.timeEnd('Read JSON');
+```
+
+For BSON:
+
+```js
+var bson = require("bson");
+var BSON = new bson.BSONPure.BSON();
+
+// Write down BSON 
+console.time('Write BSON');
+fs.writeFileSync('test-data.bson', BSON.serialize(_data, false, true, false) );
+console.timeEnd('Write BSON');
+
+// Read BSON
+console.time('Read BSON');
+_saved = BSON.deserialize(fs.readFileSync('test-data.bson'));
+console.timeEnd('Read BSON');
+```
+
+For MsgPack:
+
+```js
+var msgpack = require('msgpack');
+
+// Write down MSGPACK 
+console.time('Write MsgPack');
+fs.writeFileSync('test-data.msgpack', msgpack.pack(_data) );
+console.timeEnd('Write MsgPack');
+
+// Read MSGPACK
+console.time('Read MsgPack');
+_saved = msgpack.unpack(fs.readFileSync('test-data.msgpack'));
+console.timeEnd('Read MsgPack');
+```
+
+For JBB:
+
+```js
+var JBBEncoder = require('jbb/encoder');
+var JBBDecoder = require('jbb/decoder');
+
+// Write down JBB
+console.time('Write JBB');
+var bundle = new JBBEncoder("test-data.jbb");
+bundle.encode( _data, 'countries' );
+bundle.close();
+console.timeEnd('Write JBB');
+
+// Read JBB
+console.time('Read JBB');
+var bundle = new JBBDecoder("./");
+bundle.add('test-data.jbb');
+bundle.load(function(err, db) {
+  console.timeEnd('Read JBB');
+});
+```
