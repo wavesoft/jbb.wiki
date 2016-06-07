@@ -26,7 +26,7 @@ On our `encode.js` we are going to start by getting a reference to the JBB encod
 var Encoder = require('jbb/encoder');
 
 // Open a new bundle
-var bundle = new Encoder("borders.jbb");
+var bundle = new Encoder("simple.jbb");
 ```
 
 Then we need some data, so we are going to load the JSON data from `countries.geo.json`:
@@ -73,7 +73,7 @@ You should then call the `add` function to specify one or more bundles to load:
 
 ```javascript
 // Add bundle to load
-decoder.add("borders.jbb");
+decoder.add("simple.jbb");
 ```
 
 And finally call the `load` function to load the bundle(s):
@@ -101,7 +101,7 @@ We can now test our sample:
 ~$ ls -l
 ..
 -rw-r--r--   1 user  staff   251K Jun  5 23:33 countries.geo.json
--rw-r--r--   1 user  staff   110K Jun  5 23:34 borders.jbb
+-rw-r--r--   1 user  staff   110K Jun  5 23:34 simple.jbb
 ..
 ~$ node decode.js
 { type: 'FeatureCollection',
@@ -122,7 +122,7 @@ Contents of `encode.js`:
 var Encoder = require('jbb/encoder');
 
 // Open a new bundle
-var bundle = new Encoder("borders.jbb");
+var bundle = new Encoder("simple.jbb");
 
 // Read country borders
 var fs = require('fs');
@@ -145,7 +145,7 @@ var Decoder = require('jbb/decoder');
 var decoder = new Decoder("./");
 
 // Add bundle to load
-decoder.add("borders.jbb");
+decoder.add("simple.jbb");
 
 // Load it
 decoder.load(function( err, db ) {
