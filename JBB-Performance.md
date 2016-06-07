@@ -231,6 +231,11 @@ We also tested how well the file gets compressed, since GZip compression can be 
   </tr>
 </table>
 
+### C. Summary
+
+* JBB is about __70% faster__ than Binary-JSON (BSON) and about __30% faster__ than MsgPack on decoding speed, even with one negative test-case (#3).
+* JBB creates files that (even their compressed versions) are about __61% smaller__ than Binary-JSON (BSON) and about __55% smaller__ than MsgPack.
+
 ## Reference Scripts
 
 The following code snippets were used to measure the numbers above:
