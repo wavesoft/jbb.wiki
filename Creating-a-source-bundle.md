@@ -1,9 +1,14 @@
 ## Requirements
 
+None. Just the files you want to encode.
 
 ## Guidelines
 
-Each bundle is composed of your collection of files and the entry point file `bundle.json`. This file defines which resources should be embedded in the bundle, which loader to use in order to read them and under which name they are exposed.
+A source bundle is just a folder that contains your files and the entry point file `bundle.json`. 
+
+[[img/bundle-folder.png]]
+
+This file defines which resources should be embedded in the bundle, which loader to use in order to read them and under which name they are exposed.
 
 The typical `bundle.json` file is the following:
 
