@@ -21,6 +21,7 @@ If you have any questions you can join our gitter discussion by clicking the lin
 ## Introduction
 
 - [[Introduction to JBB]] - What is JBB and how it can help you
+- [When to use JBB](https://github.com/wavesoft/jbb/wiki/Introduction-to-JBB#when-to-use-jbb) - When JBB can be an asset for you
 - [[Installing JBB]] - How to get JBB
 - [[Frequently Asked Questions]] - For your questions
 - [[JBB file format]] - How JBB files are structured
