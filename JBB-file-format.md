@@ -2,12 +2,16 @@
 
 ***
 
-The JBB bundles are organised in 4 different streams, depending on the bit-length of the encoded structures:
+The JBB bundles are organised in 4 different streams, depending on the bit-length of the encoded data:
 
 * __`8-bit` Stream__ [S8]: For Op-Codes, UINT8, INT8
 * __`16-bit` Stream__ [S16]: For UINT16 and INT16
 * __`32-bit` Stream__ [S32]: For UINT32, INT32 and FLOAT32
 * __`64-bit` Stream__ [S64]: For FLOAT64
+
+The master stream is the `S8` on which the op-codes that define the structure of the encoded objects is stored. When an op-code argument has a type different than UINT8 or INT8, the appropriate stream will be used:
+
+[[img/streams.png]]
 
 There are 3 additional higher-level structures in a JBB bundle:
 
