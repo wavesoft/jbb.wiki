@@ -24,7 +24,7 @@ A great example can be found in the world of 3D graphics. Instead of using a dif
 
 ## When to use JBB
 
-JBB is quite slow on encoding, but very fast on decoding and quite efficient on it's size [compared to other binary protocols](https://github.com/wavesoft/jbb/wiki/JBB-Performance). This makes it an ideal archiving format, but a quite bad streaming encoder. So prefer JBB:
+JBB is quite slow on encoding, but very fast on decoding and quite efficient on it's size [compared to other binary protocols](https://github.com/wavesoft/jbb/wiki/JBB-vs-BSON-vs-MsgPack). This makes it an ideal archiving format, but a quite bad streaming encoder. So prefer JBB:
 
 * __If you are loading many resources over AJAX requests__ <br />JBB can pack them in a single bundle and load all of them in a single request.
 
