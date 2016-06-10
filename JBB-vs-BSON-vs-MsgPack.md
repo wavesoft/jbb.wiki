@@ -54,11 +54,11 @@ We compared the output file size and and loading time. The results are the follo
     <td>33.713ms</td>
     <td>32.986ms</td>
 
-    <td>6.021ms</td>
+    <td><u>6.021ms</u></td>
     <td>8.770ms</td>
 
     <td>127.750ms</td>
-    <td>7.962ms</td>
+    <td><u>7.962ms</u></td>
 
   </tr>
   <tr>
@@ -70,11 +70,11 @@ We compared the output file size and and loading time. The results are the follo
     <td>41.690ms</td>
     <td>48.039ms</td>
 
-    <td>14.350ms</td>
+    <td><u>14.350ms</u></td>
     <td>18.508ms</td>
 
     <td>215.315ms</td>
-    <td>18.269ms</td>
+    <td><u>18.269ms</u></td>
 
   </tr>
   <tr>
@@ -86,8 +86,8 @@ We compared the output file size and and loading time. The results are the follo
     <td>33.584ms</td>
     <td>30.697ms</td>
 
-    <td>18.537ms</td>
-    <td>16.346ms</td>
+    <td><u>18.537ms</u></td>
+    <td><u>16.346ms</u></td>
 
     <td>186.009ms</td>
     <td>18.545ms</td>
@@ -102,11 +102,11 @@ We compared the output file size and and loading time. The results are the follo
     <td>237.391ms</td>
     <td>404.492ms</td>
 
-    <td>151.971ms</td>
+    <td><u>151.971ms</u></td>
     <td>153.366ms</td>
 
     <td>294.919ms</td>
-    <td>5.308ms</td>
+    <td><u>5.308ms</u></td>
 
   </tr>
   <tr>
@@ -118,11 +118,11 @@ We compared the output file size and and loading time. The results are the follo
     <td>304.340ms</td>
     <td>368.778ms</td>
 
-    <td>168.251ms</td>
+    <td><u>168.251ms</u></td>
     <td>186.816ms</td>
 
     <td>539.299ms</td>
-    <td>79.913ms</td>
+    <td><u>79.913ms</u></td>
 
   </tr>
 </table>
@@ -161,8 +161,8 @@ We also tested how well the file gets compressed, since GZip compression can be 
     <td>214K</td>
     <td>146K</td>
 
-    <td>110K</td>
-    <td>70K</td>
+    <td><u>110K</u></td>
+    <td><u>70K</u></td>
 
   </tr>
   <tr>
@@ -177,8 +177,8 @@ We also tested how well the file gets compressed, since GZip compression can be 
     <td>361K</td>
     <td>184K</td>
 
-    <td>157K</td>
-    <td>78K</td>
+    <td><u>157K</u></td>
+    <td><u>78K</u></td>
 
   </tr>
   <tr>
@@ -193,8 +193,8 @@ We also tested how well the file gets compressed, since GZip compression can be 
     <td>667K</td>
     <td>220K</td>
 
-    <td>523K</td>
-    <td>166K</td>
+    <td><u>523K</u></td>
+    <td><u>166K</u></td>
 
   </tr>
   <tr>
@@ -209,8 +209,8 @@ We also tested how well the file gets compressed, since GZip compression can be 
     <td>977K</td>
     <td>2.5K</td>
 
-    <td>104B</td>
-    <td>118B</td>
+    <td><u>104B</u></td>
+    <td><u>118B</u></td>
 
   </tr>
   <tr>
@@ -225,8 +225,8 @@ We also tested how well the file gets compressed, since GZip compression can be 
     <td>2,930K</td>
     <td>1,360K</td>
 
-    <td>1,074K</td>
-    <td>877K</td>
+    <td><u>1,074K</u></td>
+    <td><u>877K</u></td>
 
   </tr>
 </table>
