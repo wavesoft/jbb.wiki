@@ -38,7 +38,7 @@ We are first going to create a very simple HTML page, name it `index.html`, with
 
 ### 2. Loading a bundle
 
-The way you load bundles exactly the same with the `node.js` version. In the run-time version, all JBB-relevant objects are located in the JBB namespace.
+The way you load bundles exactly the same with the `node.js` version. In the stand-alone version, all JBB-relevant objects are located in the JBB namespace.
 
 For loading a binary bundle we are using the `JBB.BinaryLoader`:
 
