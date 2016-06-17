@@ -73,6 +73,15 @@ module.exports = {
 };
 ```
 
+The `offset` and `pagesize` parameters are used to locate the correct property index when the properties are stored in a bulk array. For optimization purposes JBB is not slicing the array, rather you have to pick the correct index yourself. To do so, use the formula: `offset+pagesize*<index>`. For instance:
+
+```js
+// First property
+props[offset+pagesize*0];
+// 10th property
+props[offset+pagesize*9];
+```
+
 ### Loader
 
 The `profile-loader` is used by the JBB compiler or the run-time source bundle loader to load the resources specified in the `bundle.json`. It consists of two functions:
