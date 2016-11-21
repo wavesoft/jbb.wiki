@@ -4,6 +4,10 @@ If you have any questions you can join our gitter discussion by clicking the lin
 
 [![Join the chat at https://gitter.im/wavesoft/jbb](https://badges.gitter.im/wavesoft/jbb.svg)](https://gitter.im/wavesoft/jbb?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
 
+## Projects using JBB
+
+- [Audio Experiments Exhibition (Greek)](https://labs.wavesoft.gr/expo/dist)
+
 ## Tutorials
 
 - [[Encoding & Decoding a Simple Object]]
